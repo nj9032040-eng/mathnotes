@@ -410,7 +410,7 @@
           </svg>
         </div>
         <div>
-          <h1>Prox Loader</h1>
+          <h1>Math Notes</h1>
           <p class="subtitle" id="link-count">Loading links...</p>
         </div>
       </div>
@@ -559,7 +559,7 @@
       const filtered = filterLinks();
       const grouped = groupLinks(filtered);
       const container = document.getElementById("links-container");
-      document.getElementById("link-count").textContent = `${links.length} curated links, Created by Epick`;
+      document.getElementById("link-count").textContent = `${links.length} curated links, Created by Math Notes Owner`;
       document.getElementById("footer-text").textContent = `Prox Loader · ${filtered.length} of ${links.length} links`;
       document.getElementById("clear-btn").classList.toggle("visible", searchQuery.length > 0);
       container.innerHTML = "";
